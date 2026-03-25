@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Pac-Man</title>
+  <style>
+    body { margin:0; font-family:system-ui; background:#0b0b14; color:#eee; display:grid; place-items:center; min-height:100vh; }
+    .hud { display:flex; gap:16px; align-items:center; margin-bottom:10px; opacity:.95; }
+    canvas { background:#000; border:2px solid #2a2a5a; border-radius:14px; box-shadow:0 10px 30px rgba(0,0,0,.35); }
+    .hint { margin-top:10px; opacity:.7; font-size:14px; }
+    kbd { background:#14142a; border:1px solid #2a2a5a; padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="hud">
+      <div>Score: <b id="score">0</b></div>
+      <div>Gommes restantes: <b id="left">0</b></div>
+    </div>
+    <canvas id="game" width="560" height="360"></canvas>
+    <div class="hint">
+      Déplace-toi avec <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> (ou ZQSD)
+    </div>
+  </div>
+
+  <script src="pacman.js"></script>
+</body>
+</html>
